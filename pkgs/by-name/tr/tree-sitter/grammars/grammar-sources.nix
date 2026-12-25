@@ -179,6 +179,16 @@
     };
   };
 
+  blood = {
+    version = "0-unstable-2026-12-22";
+    url = "github:anomalyco/tree-sitter-blood";
+    rev = "53868306130cb4039580b2d12bf9d57684f93ab8";
+    hash = "sha256-5QUow1++wPsIuoDDuCIO/WQfLENPzgGqlgAFRE8BxIc=";
+    meta = {
+      license = lib.licenses.mit;
+    };
+  };
+
   blueprint = {
     version = "0-unstable-2026-04-18";
     url = "github:smrtrfszm/tree-sitter-blueprint";
